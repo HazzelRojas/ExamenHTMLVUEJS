@@ -1,0 +1,17 @@
+/* Estilos para iconos Font Awesome */
+
+/* Estilos para botones con iconos */
+.btn i {
+  margin-right: 0.5rem;
+}
+
+.btn-sm i {
+  margin-right: 0.25rem;
+}
+
+/* Espaciado para títulos con iconos */
+.page-title i,
+.filters-title i,
+.results-title i {
+  margin-right: 0.75rem;
+}

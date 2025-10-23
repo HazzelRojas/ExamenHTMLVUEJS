@@ -1,12 +1,104 @@
+/* Estilos globales para aplicación web de escritorio */
 @import './base.css';
 
-#app {
-  max-width: 1280px;
-  margin: 0 auto;
-  padding: 2rem;
-  font-weight: normal;
+* {
+  box-sizing: border-box;
 }
 
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  background-color: #F5F7FA;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #2C3E50;
+}
+
+#app {
+  width: 100%;
+  min-height: 100vh;
+  background-color: #F5F7FA;
+  padding: 0;
+  margin: 0;
+  max-width: none;
+}
+
+/* Asegurar que el contenido use todo el ancho disponible */
+.container-fluid {
+  width: 100%;
+  max-width: none;
+  padding: 0 20px;
+}
+
+/* Estilos para formularios */
+.form-control, .form-select {
+  border: 2px solid #E9ECEF;
+  border-radius: 8px;
+  padding: 12px 15px;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+  width: 100%;
+}
+
+.form-control:focus, .form-select:focus {
+  border-color: #1A6B9F;
+  box-shadow: 0 0 0 0.2rem rgba(26, 107, 159, 0.25);
+}
+
+/* Botones */
+.btn {
+  border-radius: 8px;
+  padding: 12px 25px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #0D4B76 0%, #1A6B9F 100%);
+  color: white;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(13, 75, 118, 0.4);
+}
+
+.btn-secondary {
+  background: #6C757D;
+  color: white;
+}
+
+.btn-success {
+  background: linear-gradient(135deg, #27AE60 0%, #2ECC71 100%);
+  color: white;
+}
+
+.btn-warning {
+  background: linear-gradient(135deg, #F39C12 0%, #E67E22 100%);
+  color: white;
+}
+
+.btn-info {
+  background: linear-gradient(135deg, #3498DB 0%, #2980B9 100%);
+  color: white;
+}
+
+/* Responsive para pantallas grandes */
+@media (min-width: 1200px) {
+  .main-container {
+    max-width: 1600px;
+  }
+}
+
+@media (min-width: 1400px) {
+  .main-container {
+    max-width: 1800px;
+  }
+}
+
+/* Enlaces */
 a,
 .green {
   text-decoration: none;
@@ -18,18 +110,5 @@ a,
 @media (hover: hover) {
   a:hover {
     background-color: hsla(160, 100%, 37%, 0.2);
-  }
-}
-
-@media (min-width: 1024px) {
-  body {
-    display: flex;
-    place-items: center;
-  }
-
-  #app {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    padding: 0 2rem;
   }
 }
